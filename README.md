@@ -1,16 +1,15 @@
-## Hi there 👋
+## Hey there! 👋
 
-<!--
-**xxwhte/xxwhte** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a junior Python backend developer interested in Data Science and Machine Learning.
 
-Here are some ideas to get you started:
+Right now, I’m exploring how AI can automate everyday tasks and help people find answers in technical documents.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech Stack**
+
+- 🐍 **Languages** · Python
+- ⚙️ **Backend** · FastAPI, aiogram, SQLAlchemy, asyncio
+- 🗄️ **Databases & Caching** · PostgreSQL, MongoDB, Redis
+- 📊 **Data Analysis** · NumPy, pandas, Matplotlib
+- 🧠 **Machine Learning** · scikit-learn, CatBoost
+- 🤖 **NLP & LLMs** · Hugging Face Transformers, Text Embeddings, RAG, Semantic Search
+- 🛠️ **Tools & Infrastructure** · Git, GitLab, Linux, Jupyter Notebook
